@@ -1,0 +1,7 @@
+{
+  "name": "publishToGithub",
+  "version": "1.0.0",
+  "description": "将学习工坊生成的文章与代码发布到固定 GitHub 账号 ibqy",
+  "main": "index.js",
+  "dependencies": {}
+}
